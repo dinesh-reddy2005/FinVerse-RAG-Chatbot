@@ -112,8 +112,8 @@ The current pipeline uses the following core components:
 |---|---|
 | Knowledge source | Financial knowledge PDF |
 | Chunking strategy | Recursive character text splitting |
-| Chunk size | 500 characters |
-| Chunk overlap | 100 characters |
+| Chunk size | 1000 characters |
+| Chunk overlap | 200 characters |
 | Embedding model | `sentence-transformers/all-MiniLM-L6-v2` |
 | Vector database | Supabase |
 | Retrieval | Similarity-based retrieval |
